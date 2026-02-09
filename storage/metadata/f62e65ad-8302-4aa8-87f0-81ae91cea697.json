@@ -1,0 +1,24 @@
+{
+  "id": "f62e65ad-8302-4aa8-87f0-81ae91cea697",
+  "filename": "healthcertificate.pdf",
+  "status": "completed",
+  "upload_time": "2026-02-10T02:29:26.686266",
+  "hash": "e6a72f541ec953ccd5b60646f4740188450d9cfd54523272a68deddf4efd1bce",
+  "path": "storage/f62e65ad-8302-4aa8-87f0-81ae91cea697_healthcertificate.pdf",
+  "behavior": {
+    "ip": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+  },
+  "risk_analysis": {
+    "decision": "review",
+    "final_risk_score": 0.5,
+    "flags": [
+      "cv_analysis_failed",
+      "suspicious_session_timing",
+      "MANUAL_REVIEW_REQUIRED"
+    ],
+    "cv_fraud_score": 0.0,
+    "semantic_score": 0.0,
+    "behavior_anomaly_score": 0.30000000000000004
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "8d54b151-b9be-4aa6-ac4f-366cf447d791",
+  "filename": "8665.pdf",
+  "status": "completed",
+  "upload_time": "2026-02-10T02:14:46.861911",
+  "hash": "7266cd91ae280f549e93a4002786cbd0b7666a351b98606ee01e3a75bb33fcaf",
+  "path": "storage/8d54b151-b9be-4aa6-ac4f-366cf447d791_8665.pdf",
+  "behavior": {
+    "ip": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+  },
+  "risk_analysis": {
+    "cv_fraud_score": 0.1,
+    "semantic_score": 0.0,
+    "behavior_anomaly_score": 0.1,
+    "final_risk_score": 0.06,
+    "decision": "approve",
+    "flags": [],
+    "details": {
+      "cv_metrics": {
+        "blur_variance": 500.0,
+        "noise_std": 0.0
+      },
+      "semantic_dates": [
+        "19-06-2030"
+      ]
+    }
+  }
+}

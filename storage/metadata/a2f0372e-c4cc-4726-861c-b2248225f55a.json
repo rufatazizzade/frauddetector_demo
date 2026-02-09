@@ -1,0 +1,31 @@
+{
+  "id": "a2f0372e-c4cc-4726-861c-b2248225f55a",
+  "filename": "Certificate of Participation.pdf",
+  "status": "completed",
+  "upload_time": "2026-02-10T02:14:52.265575",
+  "hash": "1050b9e49b3acd1e3bbabbce8834c50ed264d708d2865d3ab4c5a20940d9731b",
+  "path": "storage/a2f0372e-c4cc-4726-861c-b2248225f55a_Certificate of Participation.pdf",
+  "behavior": {
+    "ip": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+  },
+  "risk_analysis": {
+    "cv_fraud_score": 0.1,
+    "semantic_score": 0.0,
+    "behavior_anomaly_score": 0.30000000000000004,
+    "final_risk_score": 0.12000000000000001,
+    "decision": "approve",
+    "flags": [
+      "suspicious_session_timing"
+    ],
+    "details": {
+      "cv_metrics": {
+        "blur_variance": 500.0,
+        "noise_std": 0.0
+      },
+      "semantic_dates": [
+        "17-03-2027"
+      ]
+    }
+  }
+}

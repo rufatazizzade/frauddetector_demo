@@ -1,0 +1,26 @@
+{
+  "id": "02c9c8d7-492a-4216-ad57-9bb2f1963331",
+  "filename": "test_doc.pdf",
+  "status": "completed",
+  "upload_time": "2026-02-10T02:07:30.321822",
+  "hash": "efd9884a49a03cb47696799d41559722f2f7422dd8edb0b6604ac970d9f91d43",
+  "path": "storage/02c9c8d7-492a-4216-ad57-9bb2f1963331_test_doc.pdf",
+  "behavior": {
+    "ip": "127.0.0.1",
+    "user_agent": "python-requests/2.31.0"
+  },
+  "risk_analysis": {
+    "cv_fraud_score": 0.0,
+    "semantic_score": 0.0,
+    "behavior_anomaly_score": 0.5,
+    "final_risk_score": 0.15,
+    "decision": "approve",
+    "flags": [
+      "bot_user_agent"
+    ],
+    "details": {
+      "cv_metrics": {},
+      "semantic_dates": []
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "9d0f7ec1-4fcf-4396-be02-725070b12bdb",
+  "filename": "Passport.pdf",
+  "status": "completed",
+  "upload_time": "2026-02-10T02:11:27.827572",
+  "hash": "e73addd49bcf793e4a0df0bb9ec2cf6ded30124d09f186f8d4b9546721e7d1e1",
+  "path": "storage/9d0f7ec1-4fcf-4396-be02-725070b12bdb_Passport.pdf",
+  "behavior": {
+    "ip": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+  },
+  "risk_analysis": {
+    "cv_fraud_score": 0.1,
+    "semantic_score": 0.0,
+    "behavior_anomaly_score": 0.1,
+    "final_risk_score": 0.06,
+    "decision": "approve",
+    "flags": [],
+    "details": {
+      "cv_metrics": {
+        "blur_variance": 500.0,
+        "noise_std": 0.0
+      },
+      "semantic_dates": [
+        "08-07-2026"
+      ]
+    }
+  }
+}

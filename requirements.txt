@@ -1,0 +1,22 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.6.0
+pydantic-settings==2.1.0
+python-multipart==0.0.9
+python-magic-bin==0.4.14 ; sys_platform == 'win32'
+python-magic==0.4.27 ; sys_platform != 'win32'
+redis==5.0.1
+celery==5.3.6
+opencv-python-headless==4.9.0.80
+pytesseract==0.3.10
+numpy==1.26.3
+pillow==10.2.0
+scikit-learn==1.4.0
+requests==2.31.0
+logging
+python-dotenv==1.0.1
+pytest==8.0.0
+httpx==0.26.0
+tenacity==8.2.3
+passlib[bcrypt]==1.7.4
+python-jose[cryptography]==3.3.0

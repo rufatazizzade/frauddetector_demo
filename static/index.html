@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FraudGuard - Document Analysis</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FraudGuard <span class="badge">AI</span></h1>
+            <p>Advanced Document Fraud Detection System</p>
+        </header>
+
+        <main>
+            <!-- Upload Section -->
+            <section id="upload-section">
+                <div class="upload-box" id="drop-zone">
+                    <div class="icon">📄</div>
+                    <h3>Upload Document</h3>
+                    <p>Drag & drop or click to browse</p>
+                    <input type="file" id="file-input" hidden accept=".jpg,.jpeg,.png,.pdf">
+                </div>
+                <div id="error-message" class="error hidden"></div>
+            </section>
+
+            <!-- Loading Section -->
+            <section id="loading-section" class="hidden">
+                <div class="loader">
+                    <div class="spinner"></div>
+                    <p id="loading-text">Analyzing Document...</p>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section id="result-section" class="hidden">
+                <div class="result-header" id="result-header">
+                    <div class="result-icon"></div>
+                    <div>
+                        <h2 id="final-decision">Decision</h2>
+                        <p id="risk-score">Risk Score: 0.0</p>
+                    </div>
+                </div>
+
+                <div class="grid">
+                    <div class="card">
+                        <h4>Computer Vision</h4>
+                        <div class="score-ring" id="cv-score-ring">0%</div>
+                        <p class="score-label">Manipulation Risk</p>
+                    </div>
+                    <div class="card">
+                        <h4>Semantic Analysis</h4>
+                        <div class="score-ring" id="sem-score-ring">0%</div>
+                        <p class="score-label">Logic Inconsistency</p>
+                    </div>
+                    <div class="card">
+                        <h4>Behavior</h4>
+                        <div class="score-ring" id="beh-score-ring">0%</div>
+                        <p class="score-label">Session Anomaly</p>
+                    </div>
+                </div>
+
+                <div class="details-box">
+                    <h3>Analysis Flags</h3>
+                    <ul id="flags-list">
+                        <!-- Flags populated here -->
+                    </ul>
+                </div>
+
+                <div class="actions">
+                    <button class="btn secondary" onclick="resetApp()">Analyze Another</button>
+                    <button class="btn primary" onclick="showFeedback()">Verify & Train</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Feedback Modal -->
+    <div id="feedback-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Submit Human Review</h3>
+            <p>Help retrain the model by providing the correct label.</p>
+            <div class="feedback-options">
+                <button class="choice-btn" onclick="submitFeedback('approve')">✅ Approve</button>
+                <button class="choice-btn" onclick="submitFeedback('reject')">❌ Reject</button>
+            </div>
+            <textarea id="feedback-comment" placeholder="Optional comments..."></textarea>
+            <button class="btn text-btn" onclick="closeFeedback()">Cancel</button>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

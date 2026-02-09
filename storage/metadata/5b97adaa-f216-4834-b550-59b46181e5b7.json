@@ -1,0 +1,29 @@
+{
+  "id": "5b97adaa-f216-4834-b550-59b46181e5b7",
+  "filename": "CamScanner 03-19-2025 15.36.pdf",
+  "status": "completed",
+  "upload_time": "2026-02-10T02:15:04.169666",
+  "hash": "94a42618e517a4c7f45aba04eaece06d3b2e2abdecb16c78a3c093f345b74d18",
+  "path": "storage/5b97adaa-f216-4834-b550-59b46181e5b7_CamScanner 03-19-2025 15.36.pdf",
+  "behavior": {
+    "ip": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+  },
+  "risk_analysis": {
+    "cv_fraud_score": 0.1,
+    "semantic_score": 0.0,
+    "behavior_anomaly_score": 0.1,
+    "final_risk_score": 0.06,
+    "decision": "approve",
+    "flags": [],
+    "details": {
+      "cv_metrics": {
+        "blur_variance": 500.0,
+        "noise_std": 0.0
+      },
+      "semantic_dates": [
+        "10-03-2027"
+      ]
+    }
+  }
+}

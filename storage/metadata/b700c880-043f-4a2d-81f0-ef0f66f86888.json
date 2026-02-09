@@ -1,0 +1,31 @@
+{
+  "id": "b700c880-043f-4a2d-81f0-ef0f66f86888",
+  "filename": "Duolingo English Test.pdf",
+  "status": "completed",
+  "upload_time": "2026-02-10T02:14:41.021901",
+  "hash": "26906d626d1d7da9f0061986492ea382285b861f6dc261c9aae729767bfc1371",
+  "path": "storage/b700c880-043f-4a2d-81f0-ef0f66f86888_Duolingo English Test.pdf",
+  "behavior": {
+    "ip": "127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+  },
+  "risk_analysis": {
+    "cv_fraud_score": 0.1,
+    "semantic_score": 0.0,
+    "behavior_anomaly_score": 0.30000000000000004,
+    "final_risk_score": 0.12000000000000001,
+    "decision": "approve",
+    "flags": [
+      "suspicious_session_timing"
+    ],
+    "details": {
+      "cv_metrics": {
+        "blur_variance": 500.0,
+        "noise_std": 0.0
+      },
+      "semantic_dates": [
+        "20-09-2029"
+      ]
+    }
+  }
+}
